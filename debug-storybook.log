@@ -1,0 +1,78 @@
+[17:47:31.049] [INFO] [36mInitializing Storybook[39m
+[17:47:31.071] [DEBUG] Getting package.json info for D:/website-project/porto-irgi/package.json...
+[17:47:31.072] [DEBUG] Getting CLI versions from NPM for storybook...
+[17:47:31.072] [DEBUG] Executing command: pnpm info storybook version
+[17:47:31.259] [INFO] Adding Storybook version 10.1.11 to your project
+[17:47:31.264] [DEBUG] Project type detected: sveltekit
+[17:47:37.111] [PROMPT] We found a .storybook config directory in your project.
+We assume that Storybook is already instantiated for your project. Do you still want to continue and force the initialization? {"choice":true}
+[17:47:37.112] [DEBUG] Using cached package.json for D:\website-project\porto-irgi\package.json...
+[17:47:37.114] [INFO] Framework detected: sveltekit
+[17:47:37.115] [DEBUG] Getting installed version for vitest...
+[17:47:37.115] [DEBUG] Executing command: pnpm list "vitest" --json --depth=99
+[17:47:37.209] [DEBUG] Getting installed version for msw...
+[17:47:37.209] [DEBUG] Executing command: pnpm list "msw" --json --depth=99
+[17:47:41.656] [PROMPT] What configuration should we install? {"choice":"recommended"}
+[17:47:43.375] [INFO] base-generator-task-start: Generating Storybook configuration
+[17:47:43.377] [DEBUG] Using cached package.json for D:\website-project\porto-irgi\package.json...
+[17:47:43.377] [DEBUG] Using cached package.json for D:\website-project\porto-irgi\package.json...
+[17:47:43.377] [DEBUG] Using cached package.json for D:\website-project\porto-irgi\package.json...
+[17:47:43.378] [INFO] base-generator-task: - Configuring ESLint plugin
+[17:47:43.380] [DEBUG] Detected flat config at D:\website-project\porto-irgi\eslint.config.js
+[17:47:43.416] [DEBUG] Getting CLI versions from NPM for storybook...
+[17:47:43.416] [DEBUG] Executing command: pnpm info storybook version
+[17:47:43.449] [DEBUG] Getting CLI versions from NPM for @storybook/sveltekit...
+[17:47:43.449] [DEBUG] Executing command: pnpm info @storybook/sveltekit version
+[17:47:43.501] [DEBUG] Getting CLI versions from NPM for @storybook/addon-svelte-csf...
+[17:47:43.501] [DEBUG] Executing command: pnpm info @storybook/addon-svelte-csf version
+[17:47:43.546] [DEBUG] Getting CLI versions from NPM for @chromatic-com/storybook...
+[17:47:43.546] [DEBUG] Executing command: pnpm info @chromatic-com/storybook version
+[17:47:43.594] [DEBUG] Getting CLI versions from NPM for @storybook/addon-vitest...
+[17:47:43.594] [DEBUG] Executing command: pnpm info @storybook/addon-vitest version
+[17:47:43.642] [DEBUG] Getting CLI versions from NPM for @storybook/addon-a11y...
+[17:47:43.642] [DEBUG] Executing command: pnpm info @storybook/addon-a11y version
+[17:47:43.687] [DEBUG] Getting CLI versions from NPM for @storybook/addon-docs...
+[17:47:43.687] [DEBUG] Executing command: pnpm info @storybook/addon-docs version
+[17:47:43.741] [DEBUG] Getting CLI versions from NPM for eslint-plugin-storybook...
+[17:47:43.741] [DEBUG] Executing command: pnpm info eslint-plugin-storybook version
+[17:47:43.836] [INFO] base-generator-task: - Configuring main.ts
+[17:47:43.840] [INFO] base-generator-task: - Configuring preview.ts
+[17:47:43.842] [INFO] base-generator-task: - Adding Storybook command to package.json
+[17:47:43.843] [DEBUG] Getting package.json info for D:/website-project/porto-irgi/package.json...
+[17:47:43.843] [DEBUG] Using cached package.json for D:\website-project\porto-irgi\package.json...
+[17:47:43.845] [INFO] base-generator-task: - Copying framework templates
+[17:47:43.947] [DEBUG] Executing command: pnpm config get registry
+[17:47:44.040] [ERROR] [38;2;241;97;97mError: Cannot find @storybook\sveltekit\package.json, Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@storybook/sveltekit' imported from C:\Users\HP\AppData\Local\npm-cache\_npx\96f9239703459233\node_modules\storybook\dist\_node-chunks\chunk-O7UZQAUS.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+    at MessagePort.handleMessage (node:internal/modules/esm/worker:199:24)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:827:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+
+Error: Command failed with exit code 1: pnpm.cmd config get registry
+'pnpm.cmd' is not recognized as an internal or external command,
+operable program or batch file.
+    at makeError (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-Q4DOC7HF.js:12912:95)
+    at file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-Q4DOC7HF.js:13486:27
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PNPMProxy.getRegistryURL (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-Q4DOC7HF.js:14113:17)
+    at async resolveUsingBranchInstall (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5382:15)
+    at async getRendererDir (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5405:12)
+    at async templatePath (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5483:19)
+    at async copyTemplateFiles (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5498:17)
+    at async baseGenerator (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:1277:152)
+    at async GeneratorExecutionCommand.executeProjectGenerator (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:1345:101)[39m
+    at getRendererDir (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5409:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async templatePath (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5483:19)
+    at async copyTemplateFiles (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-JLFR6DEF.js:5498:17)
+    at async baseGenerator (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:1277:152)
+    at async GeneratorExecutionCommand.executeProjectGenerator (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:1345:101)
+    at async GeneratorExecutionCommand.execute (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:1367:27)
+    at async doInitiate (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:2279:68)
+    at async file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/create-storybook/dist/_node-chunks/chunk-C75MJVFW.js:2322:20
+    at async withTelemetry (file:///C:/Users/HP/AppData/Local/npm-cache/_npx/96f9239703459233/node_modules/storybook/dist/_node-chunks/chunk-2372JZ52.js:209:12)
