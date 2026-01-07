@@ -2,27 +2,22 @@
 	import '../app.css';
 	import { onMount } from 'svelte';
 	import Lenis from 'lenis';
-	import { i18n } from '$lib/i18n'; // Hasil generate paraglide
-	import { ParaglideJS } from '@itads/paraglide-sveltekit';
 
-	/**
-	 * Inisialisasi Lenis untuk efek scroll yang mewah.
-	 * Prinsip: KISS - Setup sederhana untuk User Experience maksimal.
-	 */
+	// Hapus atau komen import i18n jika belum siap digunakan
+	// import { i18n } from '$lib/i18n'; 
+
 	onMount(() => {
 		const lenis = new Lenis({
 			autoRaf: true,
-			lerp: 0.1 // Kehalusan scroll
+			lerp: 0.1
 		});
 	});
 
 	let { children } = $props();
 </script>
 
-<ParaglideJS {i18n}>
-	<div class="min-h-screen bg-zinc-950 text-zinc-50 antialiased selection:bg-white selection:text-black">
-		<main>
-			{@render children()}
-		</main>
-	</div>
-</ParaglideJS>
+<div class="min-h-screen bg-zinc-950 text-zinc-50 antialiased selection:bg-white selection:text-black">
+	<main>
+		{@render children()}
+	</main>
+</div>

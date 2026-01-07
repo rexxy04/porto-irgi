@@ -1,0 +1,15 @@
+/* src/app.css */
+/* Tailwind v4 menggunakan CSS-first approach */
+@import "tailwindcss";
+
+/* Kustomisasi tambahan tetap bisa diletakkan di bawahnya */
+:root {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  /* Di v4, @apply tetap berfungsi seperti biasa */
+  @apply bg-zinc-950 text-zinc-50;
+  margin: 0;
+  padding: 0;
+}
